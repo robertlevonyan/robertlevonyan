@@ -1,7 +1,7 @@
 <a href="https://robertlevonyan.github.io/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="I'm Robert — an Android &amp; multiplatform developer. Based in Yerevan, Armenia. Building modern, fast and well-crafted apps for 10+ years.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="I'm Robert — an Android &amp; multiplatform developer. Based in Yerevan, Armenia. Building modern, fast and well-crafted apps for 10+ years.">
   </picture>
 </a>
 
